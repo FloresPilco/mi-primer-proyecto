@@ -8,9 +8,31 @@
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+
+    <header>
+        <div class="barra">   
+    <a href="index.html" class="logo">Tienda Virtual</a>
+
+    <nav>
+        <ul class="menu"> 
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Nosotros.html">Quienes somos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="checkout.html">Realizar compra</a></li>
+        </ul>
+        </nav>
+        </div>
+        </header>
+
+        <main>
+<nav arial-label="Ruta de navegacion">
+    <a href="index.html">Inicio</a> &gt; Realizar compra
+    </nav>
+
+    <article> 
     <h1>Realizar compra</h1>
 
-    <form action="#" method="post">
+    <for action="#" method="post">
     <fieldset>
         <legend>Datos personales</legend>
         <label for="nombre">Nombre y apellido</label>
@@ -31,9 +53,9 @@
         <label for="provincia">Provincia</label>
         <select id="provincia" name="provincia" required>
         <option value="">Elegí una provincia</option>
-        <option value="misiones">Misiones</option>
-        <option value="corrientes">Corrientes</option>
-        <option value="buenos-aires">Buenos Aires</option>
+        <option value="loreto">loreto</option>
+        <option value="piura">piura</option>
+        <option value="cusco">cusco</option>
         </select>
     </fieldset>
 
@@ -44,13 +66,19 @@
         <input type="radio" id="transferencia" name="pago" value="transferencia">
         <label for="transferencia">Transferencia</label>
     </fieldset>
-
+<div class="terminos">
     <input type="checkbox" id="terminos" name="terminos" required>
     <label for="terminos">Acepto los términos y condiciones</label>
+    </div>
 
-    <button type="submit">Confirmar compra</button>
+    <button type="submit" class="boton">Confirmar compra</button>
     </form>
-    <a href="index.html">Volver al inicio</a>
-    <a href="contacto.html">pagina anterior</a>
+    </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tienda virtual. Todos los derechos reservados.</p>
+    </footer>
+    
 </body>
 </html>

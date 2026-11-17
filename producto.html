@@ -3,62 +3,66 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Remera Básica de Algodón | Tienda Virtual</title>
+    <title>Catalogo de producto | Tienda Virtual</title>
     <link rel="icon"  href="img/logo.jpg" />
     <link rel="stylesheet" href="css/estilos.css">
-    <meta
-    name="description"
-    content="Remera básica de algodón 100%, disponible en 3 colores."
-    />
+
 </head>
 <body>
+
     <header>
-    <h1>Tienda Virtual</h1>
+        <div class="barra">
+    <a href="index.html" class="logo">Tienda Virtual</a>
     <nav>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="Nosotros.html">Quienes somos</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
-            <li><a href="checkout.html">Realizar compra</a></li>
+        <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Quiénes somos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="checkout.html">Realizar compra</a></li>
         </ul>
     </nav>
+    </div>
     </header>
 
     <main>
     <nav aria-label="Ruta de navegación">
-        <a href="index.html">Inicio</a> &gt; Ropa &gt; Remera Básica
+        <a href="index.html">Inicio</a> &gt; catalogo completo
     </nav>
 
-    <article>
-        <figure>
+    <h1>Cátalogo de productos</h1>
+
+    <section class="productos">
+    <article class="producto">
+        <figure class="imagen-producto">
         <img
             src="img/remera.jpg"
-            alt="Remera básica de algodón blanca"
-        />
-        <figcaption>Remera básica, vista frontal.</figcaption>
+            alt="Remera básica de algodón blanca">
+        
+        
+        <figcaption> Basico imprescindible</figcaption>
         </figure>
 
         <h2>Remera Básica de Algodón</h2>
-        <p>Categoría: Ropa</p>
         <p><strong>s/28.05</strong></p>
         <p>
-        Una remera cómoda y fresca para todos los días, de algodón peinado.
+        Nuestra remera basica esta confeccionada con 100% de algodon premiun,ideal para el uso diario. Ofrece una textura suave al tacto, frescura de larga duracion y costuras reforzadas que  garantizan durabilidad tras cada lavada.
         </p>
 
         <h3>Características</h3>
         <ul>
-        <li>Algodón 100%</li>
-        <li>Lavable a máquina</li>
-        <li>Disponible en 3 colores</li>
+            <li>Algodón 100%</li>
+            <li>Lavable a máquina</li>
+            <li>Resistente a los lavados.</li>
         </ul>
 
-        <form action="#" method="post">
-        <label for="talle">Talla</label>
-        <select id="talle" name="talle" required>
+        <form action="checkout.html" method="post">
+        <label for="talle-1">Talla</label>
+        <select id="talle-1" name="talle" required>
             <option value="">Elegí un talla</option>
             <option value="s">S</option>
             <option value="m">M</option>
             <option value="l">L</option>
+            <option value="xl">xL</option>
         </select>
 
         <label for="cantidad">Cantidad</label>
@@ -69,47 +73,46 @@
             min="1"
             max="10"
             value="1"
-            required
-        />
+            required>
+        
+        <button type="submit" class="boton-compra">Añadir al Carrito</button>
+        </form> 
+        </article>
+        
 
-
-    <nav aria-label="Ruta de navegación">
-        <a href="producto.html">zapatillas</a> &gt; zapatillas urbanas  &gt; precios accesibles
-    </nav>
-
-    <article>
-        <figure>
+    <article class="producto destacado">
+        <figure class="imagen-producto">
         <img
             src="img/calzado.jpg"
-            alt="zapatillas urbanas"
-        />
-        <figcaption>zapatillas urbanas, vista frontal.</figcaption>
+            alt="zapatillas urbunas confort">
+        
+        <figcaption> Oferta de la semana.</figcaption>
         </figure>
 
-        <h2>zapatillas urbanas</h2>
-        <p>Categoría: Calzados</p>
-        <p><strong>s/109.92</strong></p>
+        <h2>Zapatillas urbanas confort</h2>
+        <p><strong>s/89.90</strong></p>
         <p>
-        Zapatillas urbanas confeccionadas con materiales duraderos y suela ligera para caminar comodo.
+        diseñadas para los ritmos urbano exigentes.Combinando un look moderno y urbano con tecnologia de amortiguacion par tus caminatas diarias.
         </p>
 
         <h3>Características</h3>
         <ul>
-        <li>tiene una suela ligera</li>
-        <li>Lavable a máquina</li>
-        <li>Disponible en 3 colores</li>
+        <li>Suela de goma antideslizante de alta duracion.</li>
+        <li>Malla exterior transpirable.</li>
+        <li>plantilla acolchada con memoria inteligente.</li>
         </ul>
 
-        <form action="#" method="post">
-        <label for="talle">Talla</label>
-        <select id="talle" name="talle" required>
-            <option value="">Elegí un talla</option>
-            <option value="35">35</option>
-            <option value="34">34</option>
-            <option value="42">42</option>
+        <form action="checkout.html" method="get">
+        <label for="talle-2">Talla</label>
+        <select id="talle-2" name="talle" required>
+            <option value="">Elegí una talla</option>
+            <option value="38">38</option>
+            <option value="39">39</option>
+            <option value="40">40</option>
+            <option value="41">41</option>
         </select>
 
-        <label for="cantidad">Cantidad</label>
+        <label for="cantidad-2">Cantidad</label>
         <input
             type="number"
             id="cantidad"
@@ -117,17 +120,205 @@
             min="1"
             max="10"
             value="1"
-            required
-        />
-
-        <button type="submit">Agregar al carrito</button>
+            required>
+        
+        <button type="submit" class="boton-compra">Añadir al Carrito</button>
         </form>
-    </article>
-    </main>
+        </article>
 
+        
+    <article class="producto">
+        <figure class="imagen-producto">
+        <img
+            src="img/lentes solo.jpg"
+            alt="lentes de sol aviador clasico">
+        
+
+        <figcaption>Tendencia de la temporada</figcaption>
+        </figure>
+
+        <h2>Lentes de sol Aviador Clasico</h2>
+        <p><strong>s/ 38.50</strong></p>
+        <p>Proteje tus ojos con estilo gracias a estos lentes de diseño aviador iconico.Cuentan con un marco metalico resistente y lunas con proteccion contra los rayos solares.</p>
+<
+        <h3>Caracteristica</h3>
+        <ul>
+        <li>Protección UV400 total contra los rayos UVA y UVB.</li>
+        <li>Marco metálico ligero y altamente resistente a impactos.</li>
+        <li>Almohadillas nasales regulables para un ajuste cómodo.</li>
+        </ul>
+
+        <form action="checkout.html" method="get">
+        <label for="talle-3">Talla</label>
+        <select id="talle-3" name="talle" required>
+            <option value="">Elegí una medida</option>
+            <option value="s">estrecha</option>
+            <option value="m">Estandar</option>
+            <option value="l">Ancha</option>
+        </select>
+
+        <label for="cantidad-3">Cantidad</label>
+        <input
+            type="number"
+            id="cantidad"
+            name="cantidad"
+            min="1"
+            max="10"
+            value="1"
+            required>
+        
+        <button type="submit" class="boton-compra">Añadir al Carrito</button>
+        </form>
+        </article>
+
+    <article class="producto">
+        <figure class="imagen-producto">
+        <img
+            src="img/pantalones.jpg"
+            alt="pantalones jeans slim fit">
+        
+
+        <figcaption>Mas vendido.</figcaption>
+        </figure>
+
+        <h2>Pantalones Jeans Slim Fit</h2>
+        <p><strong>s/89.90</strong></p>
+        <p>
+        Jeans modernos de corte clásico y gran comodidad. Ideales para cualquier ocasión gracias a su tela flexible que se amolda al cuerpo.
+        </p>
+
+        <h3>Características</h3>
+        <ul>
+        <li>Corte slim fit que estiliza la figura sin ajustar en exceso.</li>
+        <li>Tela denim con porcentaje de elastano para mayor flexibilidad.</li>
+        <li>Bolsillos funcionales reforzados en la parte delantera y posterior.</li>
+        </ul>
+
+        <form action="checkout.html" method="get">
+        <label for="talle-4">Talla</label>
+        <select id="talle-4" name="talle" required>
+            <option value="">Elegí un talla</option>
+            <option value="30">30</option>
+            <option value="32">32</option>
+            <option value="34">34</option>
+            <option value="36">36</option>
+        </select>
+
+        <label for="cantidad-4">Cantidad</label>
+        <input
+            type="number"
+            id="cantidad"
+            name="cantidad"
+            min="1"
+            max="10"
+            value="1"
+            required>
+        
+        <button type="submit" class="boton-compra">Añadir al Carrito</button>
+        </form>
+        </article>
+
+    <article class="producto">
+        <figure class="imagen-producto">
+        <img
+            src="img/polera solo.jpg"
+            alt="Polera hoodie casual con capucha">
+        
+
+        <figcaption>En oferta</figcaption>
+        </figure>
+
+        <h2>Polera hoodie Casual.</h2>
+        <p><strong>s/69.90</strong></p>
+        <p>
+        Polera con capucha ideal para el día a día. Confeccionada con algodón abrigador y suave por dentro para mantener el confort.
+        </p>
+
+        <h3>Características</h3>
+        <ul>
+        <li>Capucha regulable con cordones resistentes.</li>
+        <li>Bolsillo delantero tipo canguro amplio y cómodo.</li>
+        <li>Puños y pretina acanalados para un mejor ajuste al cuerpo.</li>
+        </ul>
+
+        <form action="checkout.html" method="get">
+        <label for="talle-5">Talla</label>
+        <select id="talle-5" name="talle" required>
+            <option value="">Elegí un talla</option>
+            <option value="s">S</option>
+            <option value="m">M</option>
+            <option value="l">L</option>
+            <option value="xl">xL</option>
+        </select>
+
+        <label for="cantidad-5">Cantidad</label>
+        <input
+            type="number"
+            id="cantidad"
+            name="cantidad"
+            min="1"
+            max="10"
+            value="1"
+            required>
+        
+        <button type="submit" class="boton-compra">Añadir al Carrito</button>
+        </form>
+        </article>
+        
+
+    <article class="producto">
+        <figure class="imagen-producto">
+        <img
+            src="img/gorras.jpg"
+            alt="Gorra urbana y ajustable con visera">
+        
+
+        <figcaption>Nuevo ingreso.</figcaption>
+        </figure>
+
+        <h2>Gorra Urbana y Ajustable</h2>
+        <p><strong>s/35.00</strong></p>
+        <p>
+        Accesorio perfecto para protegerte del sol con estilo. Cuenta con un diseño moderno de alta ventilación y correa regulable.
+        </p>
+
+        <h3>Características</h3>
+        <ul>
+        <li>Broche posterior ajustable para adaptarse a cualquier tamaño.</li>
+            <li>Visera curva que brinda una óptima protección solar.</li>
+            <li>Ojales bordados que permiten una correcta ventilación.</li>
+
+        </ul>
+
+        <form action="checkout.html" method="get">
+        <label for="talle-6">Talla</label>
+        <select id="talle-6" name="talle" required>
+            <option value="">Elegí un talla</option>
+            <option value="estandar">Talla Única (Ajustable)</option>
+        </select>
+
+        <label for="cantidad-6">Cantidad</label>
+        <input
+            type="number"
+            id="cantidad"
+            name="cantidad"
+            min="1"
+            max="10"
+            value="1"
+            required>
+        
+        <button type="submit" class="boton-compra">Añadir al Carrito</button>
+        </form>
+        </article>
+    </section>
+        </main>
+
+
+
+    
     <footer>
     <p>&copy; 2026 Tienda Virtual. Posadas, Misiones.</p>
+    <p> Todos los derechos resevados.</p>
     </footer>
 </body>
 </html>
- 

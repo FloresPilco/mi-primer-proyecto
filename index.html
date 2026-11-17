@@ -8,24 +8,34 @@
     name="description"
     content="Tienda online de ropa, calzados y accesorios."
     />
+
     <link rel="icon"  href="img/logo.jpg" />
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+
     <header>
-    <h1>Tienda Virtual</h1>
+    <div class="barra">  
+    <a href="index.html" class="logo">Tienda virtual</a>
+
     <nav>
-        <ul>
+        <ul class="menu"> 
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="Nosotros.html">Quienes somos</a></li>
+        <li><a href="Nosotros.html">Quiénes somos</a></li>
         <li><a href="contacto.html">Contacto</a></li>
         <li><a href="checkout.html">Realizar compra</a></li>
         </ul>
     </nav>
+    </div>
     </header>
 
-    <main>
+    <section class="hero">
+            <h1>Tu tienda de confianza</h1>
+            <p>Los mejores productos, al mejor precio, con envío a todo el país.</p>
+            <a href="productos.html" class="boton">Ver productos</a>
+</section>
 
+    <main>
     <section>
         <h2>Bienvenidos a nuestra tienda</h2>
         <p>Encontrá lo que buscás con envíos a todo el país.</p>
@@ -35,99 +45,99 @@
         <h2>Productos destacados</h2>
         <p>Descubre nuestra selección de la semana.</p>
 
-    </section>
-
-    <article>
+        <div class="productos">
+    <article class="producto">
         <a href="producto.html">
     <img
             src="img/remera.jpg"
-            alt="Remera Básica de Algodón"/>
+            alt="Remera Básica de Algodón">
         </a>
+
         <h3><a href="producto.html">Remera Básica de Algodón</a></h3>
         <p>ideal para el uso diario.</p>
         <p><strong>s/28.05</strong></p>
     </article>
 
-    <article>
+    <article class="producto destacado">
         <a href="producto.html">
         <img
             src="img/calzado.jpg"
-            alt="Zapatillas Urbanas"
-        />
+            alt="Zapatillas Urbanas">
+
         </a>
         <h3><a href="producto.html">Zapatillas Urbanas</a></h3>
         <p>Zapatillas urbanas confeccionadas con materiales duraderos y suela ligera para caminar comodo.</p>
-        <p><strong>s/109.92</strong></p>
+        <p><strong>s/109.90</strong></p>
     </article>
 
-    <article>
+    <article class="producto">
         <a href="producto.html">
         <img
             src="img/lentes per.jpg"
-            alt="lentes de sol aviador"
-        />
+            alt="lentes de sol aviador">
+        
         </a>
         <h3><a href="producto.html">lentes de sol aviador</a></h3>
         <p>proteccion y un estilo atemporal con montura metalica ligera y proteccion uv.</p>
         <p><strong>s/38.50</strong></p>
     </article> 
 
-    <article>
+    <article class="producto">
         <a href="producto.html">
         <img
             src="img/pantalones.jpg"
-            alt="pantalones jeans slim fit"
-        />
+            alt="pantalones jeans slim fit">
+        
         </a>
         <h3><a href="producto.html">pantalones jeans slim fit</a></h3>
         <p>jeans modernos de corte clasico y gran comodidad.</p>
         <p><strong>s/89.90</strong></p>
     </article>
 
-    <article>
+    <article class="producto">
         <a href="producto.html">
         <img
             src="img/polera solo.jpg"
-            alt="polera hooddie casual"
-        />
+            alt="polera hooddie casual">
+        
         </a>
         <h3><a href="producto.html">polera hooddie casual</a></h3>
         <p>polera con capucha ideal para el dia a dia.</p>
         <p><strong>s/69.90</strong></p>
     </article>
 
-    <article>
+    <article class="producto">
         <a href="producto.html">
         <img
             src="img/gorras.jpg"
-            alt="gorra urbana y ajustable"
-        />
+            alt="gorra urbana y ajustable">
+        
         </a>
         <h3><a href="producto.html">gorra urbana y ajustable</a></h3>
         <p>accesorio perfecto para protegerte del sol con estilo.</p>
         <p><strong>s/35.00</strong></p>
     </article>
-    <aside>
-        
+    </div>
+    </section>
+
+    <aside> 
         <h2>Categorías</h2>
-
         <ul>
-        <li>Ropa</li>
-        <li>Calzado</li>
-        <li>Accesorios</li>
-        <li>pantalones</li>
-        <li>poleras</li>
-        <li>gorras y sombreros</li>
-        </ul>
-
+        <li><a href="productos.html?cat=ropa">Ropa</a></li>
+        <li><a href="productos.html?cat=calzado">Calzado</a></li>
+        <li><a href="productos.html?cat=accesorios">Accesorios</a></li>
+        <li><a href="productos.html?cat=pantalones">Pantalones</a></li>
+        <li><a href="productos.html?cat=poleras">Poleras</a></li>
+        <li><a href="productos.html?cat=gorras">Gorras y sombreros</a></li>
+    </ul>
     </aside>
     </main>
 
     
-
     <footer>
     <p>&copy; 2026 Tienda Virtual. Posadas, Misiones.</p>
     <a href="mailto:hola@tiendavirtual.com">hola@tiendavirtual.com</a>
+    <p>Todos los derechos reservados.</p>
     </footer>
 </body>
 </html>
