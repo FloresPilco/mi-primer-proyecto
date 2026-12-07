@@ -21,7 +21,7 @@
     <nav>
         <ul class="menu"> 
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="Nosotros.html">Quiénes somos</a></li>
+        <li><a href="nosotros.html">Quiénes somos</a></li>
         <li><a href="contacto.html">Contacto</a></li>
         <li><a href="checkout.html">Realizar compra</a></li>
         </ul>
@@ -29,11 +29,19 @@
     </div>
     </header>
 
-    <section class="hero">
+<!-- <section class="hero">
             <h1>Tu tienda de confianza</h1>
             <p>Los mejores productos, al mejor precio, con envío a todo el país.</p>
             <a href="productos.html" class="boton">Ver productos</a>
-</section>
+</section> -->
+
+<section class="hero">
+        <h1 id="Tienda-virtual">Tu tienda de confianza</h1>
+        <p>Los mejores productos, al mejor precio, con envío a todo el país.</p>
+        <img id="banner-promo" src="banner.jpg" alt="Banner promocional de la tienda virtual">
+        <br>
+        <a href="productos.html" class="boton">Ver productos</a>
+    </section>
 
     <main>
     <section>
@@ -42,9 +50,29 @@
     </section>
 
     <section>
-        <h2>Productos destacados</h2>
+        <h2 id="titulo-disponible">Productos destacados</h2>
         <p>Descubre nuestra selección de la semana.</p>
 
+    <form class="filtros" id="form-filtros">
+            <input type="text" id="buscador" placeholder="Ej: Zapatillas, remera, gorra...">
+            <select id="categoria">
+                <option value="todas">Todas las categorías</option>
+                <option value="Calzado">Calzado</option>
+                <option value="Ropa">Ropa</option>
+                <option value="Accesorios">Accesorios</option>
+            </select>
+
+            <select id="orden-precio">
+        <option value="defecto">Ordenar por precio</option>
+        <option value="menor-mayor">Precio: menor a mayor</option>
+        <option value="mayor-menor">Precio: mayor a menor</option>
+    </select>
+        </form>
+
+        <div class="productos" id="lista-productos"></div>
+    
+
+        <!-- 
         <div class="productos">
     <article class="producto">
         <a href="producto.html">
@@ -118,7 +146,10 @@
         <p><strong>s/35.00</strong></p>
     </article>
     </div>
-    </section>
+<section>
+
+    <div class="productos" id="lista-productos"></div>
+    </section>-->
 
     <aside> 
         <h2>Categorías</h2>
@@ -139,7 +170,7 @@
     <a href="mailto:hola@tiendavirtual.com">hola@tiendavirtual.com</a>
     <p>Todos los derechos reservados.</p>
     </footer>
-    <script src="js/script.js"defer></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
 <!--

@@ -16,23 +16,44 @@
     <nav>
         <ul class="menu"> 
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="Nosotros.html">Quienes somos</a></li>
+        <li><a href="nosotros.html">Quienes somos</a></li>
         <li><a href="contacto.html">Contacto</a></li>
         <li><a href="checkout.html">Realizar compra</a></li>
+        <li><a href="checkout.html">carrito (<span id="contador-carrito">0</span>)</a></li>
         </ul>
         </nav>
         </div>
         </header>
 
         <main>
-<nav arial-label="Ruta de navegación">
+<nav aria-label="Ruta de navegación">
     <a href="index.html">Inicio</a> &gt; Realizar compra
     </nav>
 
     <article> 
     <h1>Realizar compra</h1>
 
-    <for action="#" method="post">
+    <section class="carrito">
+        <h2>Tu carrito</h2>
+        <div id="lista-carrito"></div>
+            <p id="mensaje-envio"></p>
+
+            <label for="cupon">Cupon de descuento</label>
+            <input type="text" id="cupon" placeholder="ej:capol10">
+            <button type="button" id="btn-cupon"class="boton">Aplicar cupón</button>
+            <p id="mensaje-cupon"></p>
+
+
+            <div class="totales-carrito">
+                <p>Subtotal: <strong id="subtotal-carrito">s/ 0.00</strong></p>
+                <p>Descuento: <strong id="descuento-carrito">s/ 0.00</strong></p>
+                <p>Total: <strong id="total-carrito">s/ 0.00</strong></p>  
+            </div>
+            
+            <button type="button" id="btn-vaciar" class="boton-secundario">Vaciar carrito</button>
+    </section>
+
+    <form id="form-checkout" action="#" method="post">
     <fieldset>
         <legend>Datos personales</legend>
         <label for="nombre">Nombre y apellidos</label>
@@ -66,6 +87,7 @@
         <input type="radio" id="transferencia" name="pago" value="transferencia">
         <label for="transferencia">Transferencia</label>
     </fieldset>
+    
 <div class="terminos">
     <input type="checkbox" id="terminos" name="terminos" required>
     <label for="terminos">Acepto los términos y condiciones</label>
@@ -79,6 +101,8 @@
     <footer>
         <p>&copy; 2026 Tienda virtual. Todos los derechos reservados.</p>
     </footer>
+
+    <script src="js/script.js" defer></script>
     
 </body>
 </html>

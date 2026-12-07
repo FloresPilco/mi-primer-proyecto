@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Catalogo de producto | Tienda Virtual</title>
+    <title>Catálogo de productos | Tienda Virtual</title>
     <link rel="icon"  href="img/logo.jpg" />
     <link rel="stylesheet" href="css/estilos.css">
 
@@ -16,7 +16,7 @@
     <nav>
         <ul class="menu">
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="nosotros.html">Quiénes somos</a></li>
+        <li><a href="Nosotros.html">Quiénes somos</a></li>
         <li><a href="contacto.html">Contacto</a></li>
         <li><a href="checkout.html">Realizar compra</a></li>
         </ul>
@@ -28,9 +28,29 @@
     <nav aria-label="Ruta de navegación">
         <a href="index.html">Inicio</a> &gt; catalogo completo
     </nav>
+    <h1>catálogo de productos</h1>
+    <h2 id="titulo-disponibles">productos disponibles</h2>
 
-    <h1>Cátalogo de productos</h1>
+    <form id="form-filtros">
+            <input type="text" id="buscador" placeholder="Buscar producto..." />
+            
+            <select id="categoria">
+                <option value="todas">Todas las categorías</option>
+                <option value="Calzado">Calzado</option>
+                <option value="Ropa">Ropa</option>
+                <option value="Accesorios">Accesorios</option>
+            </select>
 
+            <select id="orden-precio">
+                <option value="defecto">Ordenar por...</option>
+                <option value="menor-mayor">Precio: menor a mayor</option>
+                <option value="mayor-menor">Precio: mayor a menor</option>
+            </select>
+        </form>
+
+        <section class="productos" id="lista-productos"></section>
+    </main>
+    <!--
     <section class="productos">
     <article class="producto">
         <figure class="imagen-producto">
@@ -45,7 +65,7 @@
         <h2>Remera Básica de Algodón</h2>
         <p><strong>s/28.05</strong></p>
         <p>
-        Nuestra remera basica esta confeccionada con 100% de algodon premiun,ideal para el uso diario. Ofrece una textura suave al tacto, frescura de larga duracion y costuras reforzadas que  garantizan durabilidad tras cada lavada.
+        Nuestra remera básica está confeccionada con 100% de algodón premium, ideal para el uso diario. Ofrece una textura suave al tacto, frescura de larga duración y costuras reforzadas que garantizan durabilidad tras cada lavada.
         </p>
 
         <h3>Características</h3>
@@ -62,10 +82,10 @@
             <option value="s">S</option>
             <option value="m">M</option>
             <option value="l">L</option>
-            <option value="xl">xL</option>
+            <option value="xl">XL</option>
         </select>
 
-        <label for="cantidad">Cantidad</label>
+        <label for="cantidad-1">Cantidad</label>
         <input
             type="number"
             id="cantidad"
@@ -84,7 +104,7 @@
         <figure class="imagen-producto">
         <img
             src="img/calzado.jpg"
-            alt="zapatillas urbunas confort">
+            alt="zapatillas urbanas confort">
         
         <figcaption> Oferta de la semana.</figcaption>
         </figure>
@@ -248,7 +268,7 @@
             <option value="s">S</option>
             <option value="m">M</option>
             <option value="l">L</option>
-            <option value="xl">xL</option>
+            <option value="xl">XL</option>
         </select>
 
         <label for="cantidad-5">Cantidad</label>
@@ -310,8 +330,8 @@
         <button type="submit" class="boton-compra">Añadir al Carrito</button>
         </form>
         </article>
-    </section>
-        </main>
+    </section>-->
+        
 
 
 
@@ -320,5 +340,6 @@
     <p>&copy; 2026 Tienda Virtual. Posada, Misiones.</p>
     <p> Todos los derechos reservados.</p>
     </footer>
+    <script src="js/script.js"></script>
 </body>
 </html>
